@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the version used in your analysis."
+type: software
+title: "UAV survey simulation for intercropped coffee"
+authors:
+  - family-names: Nguyen
+    given-names: Trung Duc
+    orcid: "https://orcid.org/0000-0003-1225-2515"
+version: 1.0.0
+date-released: 2026-12-14
+repository-code: "https://github.com/ntducphd/coffee-uav-survey-simulation"
+url: "https://github.com/ntducphd/coffee-uav-survey-simulation/tree/v1.0.0"
+keywords:
+  - coffee
+  - intercropping
+  - UAV
+  - survey design
+  - flight planning
