@@ -13,6 +13,10 @@
 !/coffee_uav/evidence.py
 !/coffee_uav/model.py
 !/coffee_uav/plot.py
+!/coffee_uav/placement.py
+!/map_error/
+!/map_error/*.py
+!/map_error/sha256.json
 !/reference/
 !/reference/geometry.csv
 !/reference/two_stage.csv
